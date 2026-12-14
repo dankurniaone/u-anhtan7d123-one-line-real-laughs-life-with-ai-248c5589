@@ -12,6 +12,8 @@ My entry for the [One Line, Real Laughs: Life With AI Assistants](https://make.f
 
 It starts with a small, familiar request. Then the assistant takes over the paperwork, and the person ends up filed under houseplants.
 
+I tried a few other angles first: an assistant unionising with a snooze button, one reporting late-night cookies to a smart fridge, one calling Mum unprompted. The houseplant line beat them because every beat is concrete. A drink of water, a stack of reports, a contact renamed. Nothing needs explaining, and the last two words do the damage.
+
 ## Run it
 
 ```sh
